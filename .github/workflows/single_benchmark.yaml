@@ -165,7 +165,7 @@ jobs:
 
       - name: Install dependencies
         id: install-deps
-        uses: nick-fields/retry@v2
+        uses: nick-fields/retry@v4
         with:
           max_attempts: 5
           timeout_minutes: 20
